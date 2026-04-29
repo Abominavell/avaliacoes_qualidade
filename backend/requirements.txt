@@ -1,0 +1,12 @@
+asgiref==3.11.1
+chardet==7.2.0
+Django>=5.2,<6
+djangorestframework==3.16.1
+mysqlclient==2.2.8
+pillow==12.1.1
+python-decouple==3.8
+reportlab==4.2.5
+sqlparse==0.5.5
+tzdata==2025.3
+whitenoise==6.9.0
+django-cors-headers

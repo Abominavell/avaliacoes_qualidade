@@ -1,0 +1,16 @@
+System check identified some issues:
+
+WARNINGS:
+avaliacoes.AvaliacaoFornecedor: (models.W042) Auto-created primary key used when not defining a primary key type, by default 'django.db.models.AutoField'.
+	HINT: Configure the DEFAULT_AUTO_FIELD setting or the AvaliacoesConfig.default_auto_field attribute to point to a subclass of AutoField, e.g. 'django.db.models.BigAutoField'.
+contratos.Contrato: (models.W042) Auto-created primary key used when not defining a primary key type, by default 'django.db.models.AutoField'.
+	HINT: Configure the DEFAULT_AUTO_FIELD setting or the ContratosConfig.default_auto_field attribute to point to a subclass of AutoField, e.g. 'django.db.models.BigAutoField'.
+fornecedores.Fornecedor: (models.W042) Auto-created primary key used when not defining a primary key type, by default 'django.db.models.AutoField'.
+	HINT: Configure the DEFAULT_AUTO_FIELD setting or the FornecedoresConfig.default_auto_field attribute to point to a subclass of AutoField, e.g. 'django.db.models.BigAutoField'.
+Iniciando sincronizacao: fiscais
+[ok] fiscais (200) {"total_recebido": 36, "total_processado": 36, "total": null}
+Iniciando sincronizacao: fornecedores
+[ok] fornecedores (200) {"total_recebido": 2025, "total_processado": 2025, "total": null}
+Iniciando sincronizacao: contratos
+[ok] contratos (200) {"total_recebido": 36, "total_processado": 36, "total": null}
+[{"recurso": "fiscais", "status_code": 200, "detail": null, "total_recebido": 36, "total_processado": 36, "total": null}, {"recurso": "fornecedores", "status_code": 200, "detail": null, "total_recebido": 2025, "total_processado": 2025, "total": null}, {"recurso": "contratos", "status_code": 200, "detail": null, "total_recebido": 36, "total_processado": 36, "total": null}]

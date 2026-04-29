@@ -1,0 +1,14 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Ajuste se a pasta pública no cPanel tiver outro nome (case-sensitive no Linux).
+  RewriteBase /avaliacoes_fornecedor/
+
+  # Arquivos e pastas reais (CSS, JS, imagens, favicon) são servidos normalmente.
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # SPA: só redireciona para index.html desta pasta (não para a raiz do domínio).
+  RewriteRule ^index\.html$ - [L]
+  RewriteRule . index.html [L]
+</IfModule>

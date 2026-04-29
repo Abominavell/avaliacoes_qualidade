@@ -1,0 +1,37 @@
+# Python / Django
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.log
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Node / frontend
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# Ambiente
+.env
+.env.*
+!.env.example
+
+# IDE / SO
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Arquivos empacotados por engano em pastas do projeto
+**/git.zip
+
+# Backups locais (opcional)
+db_backup*.json
